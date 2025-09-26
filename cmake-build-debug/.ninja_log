@@ -1,0 +1,15 @@
+# ninja log v6
+1	83	7803350927740294	CMakeFiles/hh.dir/hh.c.obj	e6a84aedef2134d
+1	84	7803351038187811	CMakeFiles/main.dir/main.c.obj	70252d18181af1cd
+2	85	7803350995723031	CMakeFiles/Data_Structures_in_C.dir/main.c.obj	346d00c6a9dcd3ac
+4	96	7805741189740306	CMakeFiles/hh.dir/1/zhizhen.c.obj	6862cc7b98df48cf
+84	183	7803351039020469	main.exe	74c204705b710299
+17	97	7803350995880017	CMakeFiles/Data_Structures_in_C.dir/hh.c.obj	514e17f26e1dd9a8
+1	248	7805754131076088	build.ninja	c6a03ec932d44d38
+3	407	7804920528747122	CMakeFiles/hh.dir/1/hh.c.obj	d478d1b5facc615e
+1	779	7805739280787324	CMakeFiles/hh.dir/1/shuzu.c.obj	cd9d22a22561839b
+1	84	7805751730667720	CMakeFiles/shuzu.dir/1/shuzu.c.obj	de2fe75507490eee
+85	184	7805751731504716	shuzu.exe	1f3c86b57d47f37c
+2	261	7805754131076088	build.ninja	c6a03ec932d44d38
+2	83	7805755624526210	CMakeFiles/zhizhen2.dir/1/zhizhen2.c.obj	e69ab44458e9267b
+84	188	7805755625350457	zhizhen2.exe	29a2b12853d4927d
